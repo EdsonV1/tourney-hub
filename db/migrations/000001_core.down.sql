@@ -1,0 +1,21 @@
+DROP TABLE IF EXISTS
+  player_stats,
+  notifications,
+  dispute_verdicts,
+  disputes,
+  standings,
+  results,
+  match_participants,
+  matches,
+  phases,
+  team_members,
+  participants,
+  players,
+  tournament_roles,
+  tournament_formats,
+  tournaments,
+  rulesets,
+  formats,
+  sports,
+  organizations
+CASCADE;
